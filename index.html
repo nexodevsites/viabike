@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conheça a Via Bike: o melhor catálogo de bicicletas elétricas e convencionais de alto padrão. Encontre a bike ideal para sua mobilidade urbana e compre direto pelo WhatsApp!">
+  <title>Via Bike - Bicicletas Elétricas e Convencionais | Estilo Urbano e Mobilidade</title>
+  
+  <!-- CSS Principal -->
+  <link rel="stylesheet" href="index.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="logo.png" type="image/png">
+  
+  <!-- Banco de Dados e Lógica do App (Carregados com defer) -->
+  <script src="products.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+  <!-- DIVIDER INICIAL DE ESTILO (FAIXA DE TRÂNSITO) -->
+  <div class="traffic-stripes"></div>
+
+  <!-- STICKY HEADER -->
+  <header class="header" id="main-header">
+    <div class="container nav-container">
+      <!-- Logo da Loja -->
+      <a href="#" class="logo" id="header-logo" aria-label="Via Bike Home">
+        <img src="logo.png" alt="Logo Via Bike" class="logo-img">
+        <span>VIA <span class="logo-accent">BIKE</span></span>
+      </a>
+
+      <!-- Menu de Navegação -->
+      <nav aria-label="Navegação Principal">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#eletricas" class="nav-link" id="link-eletricas">Elétricas</a></li>
+          <li><a href="#convencionais" class="nav-link" id="link-convencionais">Convencionais</a></li>
+          <li><a href="#entregas" class="nav-link" id="link-entregas">Entregas</a></li>
+          <li><a href="#duvidas" class="nav-link" id="link-duvidas">Dúvidas</a></li>
+          <li><a href="#localizacao" class="nav-link" id="link-localizacao">Localização</a></li>
+          <!-- Botão CTA visível apenas no menu mobile -->
+          <li class="mobile-cta">
+            <a href="#" class="btn btn-primary btn-whatsapp-link header-cta-mobile" target="_blank" rel="noopener noreferrer">
+              <span>Falar no WhatsApp</span>
+              <span class="btn-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Botão CTA no Header (Desktop) -->
+      <div class="header-cta">
+        <a href="#" class="btn btn-primary btn-whatsapp-link" id="btn-whatsapp-header" target="_blank" rel="noopener noreferrer">
+          <span>Falar no WhatsApp</span>
+          <span class="btn-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </span>
+        </a>
+      </div>
+
+      <!-- Hamburguer Menu Button -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-tag">A Revolução da Mobilidade</span>
+          <h1>Mude o ritmo da cidade com a <span>Via Bike</span></h1>
+          <p class="hero-text">
+            Performance, economia e atitude. Explore nossa linha exclusiva de bicicletas elétricas e convencionais projetadas para dominar o asfalto e as ciclovias urbanas.
+          </p>
+          <div class="hero-actions">
+            <a href="#eletricas" class="btn btn-primary" id="btn-hero-eletricas">
+              <span>Ver Elétricas</span>
+              <span class="btn-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </a>
+            <a href="#" class="btn btn-secondary btn-whatsapp-link" id="btn-hero-whatsapp" target="_blank" rel="noopener noreferrer">
+              <span>Falar no WhatsApp</span>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Ilustração lateral / Badge flutuante -->
+        <div class="hero-illustration">
+          <div class="hero-badge-container">
+            <div class="hero-badge-title">Autonomia e Potência</div>
+            <div class="hero-badge-value">Até 110km</div>
+            <div class="hero-badge-title">Por recarga elétrica</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. CATÁLOGO - BICICLETAS ELÉTRICAS -->
+    <section class="catalog-section" id="eletricas">
+      <div class="container">
+        <!-- Cabeçalho da Seção -->
+        <div class="section-header">
+          <span class="section-tag">// Linha Urbana & Performance</span>
+          <h2>Bicicletas <span>Elétricas</span></h2>
+        </div>
+
+        <!-- Barra de Filtros -->
+        <div class="filter-bar" id="filters-eletrica">
+          <div class="filter-group">
+            <label for="search-el" class="filter-label">Buscar Modelo</label>
+            <input type="text" id="search-el" class="input-text" placeholder="Ex: Volt S, City...">
+          </div>
+          
+          <div class="filter-group price-slider-container">
+            <div class="price-range-info">
+              <span class="filter-label">Preço Máximo</span>
+              <span id="price-val-el" class="price-val">R$ 20.000</span>
+            </div>
+            <input type="range" id="price-el" min="4000" max="20000" step="500" value="20000">
+          </div>
+          
+          <div class="filter-group">
+            <label for="sort-el" class="filter-label">Ordenar Por</label>
+            <select id="sort-el" class="select-sort">
+              <option value="destaque">Mais Vendidas</option>
+              <option value="preco-asc">Menor Preço</option>
+              <option value="preco-desc">Maior Preço</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Grid de Produtos -->
+        <div class="products-grid" id="grid-eletrica">
+          <!-- Gerado Dinamicamente via JS -->
+        </div>
+
+        <!-- Carregar Mais -->
+        <div class="catalog-footer">
+          <button class="btn btn-secondary" id="btn-load-more-el">
+            <span>Carregar Mais Modelos</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CATÁLOGO - BICICLETAS CONVENCIONAIS -->
+    <section class="catalog-section" id="convencionais">
+      <div class="container">
+        <!-- Cabeçalho da Seção -->
+        <div class="section-header">
+          <span class="section-tag">// Linha Esporte, Urbana & Lazer</span>
+          <h2>Bicicletas <span>Convencionais</span></h2>
+        </div>
+
+        <!-- Barra de Filtros -->
+        <div class="filter-bar" id="filters-convencional">
+          <div class="filter-group">
+            <label for="search-conv" class="filter-label">Buscar Modelo</label>
+            <input type="text" id="search-conv" class="input-text" placeholder="Ex: Speed, Mountain...">
+          </div>
+          
+          <div class="filter-group price-slider-container">
+            <div class="price-range-info">
+              <span class="filter-label">Preço Máximo</span>
+              <span id="price-val-conv" class="price-val">R$ 12.000</span>
+            </div>
+            <input type="range" id="price-conv" min="1000" max="12000" step="250" value="12000">
+          </div>
+          
+          <div class="filter-group">
+            <label for="sort-conv" class="filter-label">Ordenar Por</label>
+            <select id="sort-conv" class="select-sort">
+              <option value="destaque">Mais Vendidas</option>
+              <option value="preco-asc">Menor Preço</option>
+              <option value="preco-desc">Maior Preço</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Grid de Produtos -->
+        <div class="products-grid" id="grid-convencional">
+          <!-- Gerado Dinamicamente via JS -->
+        </div>
+
+        <!-- Carregar Mais -->
+        <div class="catalog-footer">
+          <button class="btn btn-secondary" id="btn-load-more-conv">
+            <span>Carregar Mais Modelos</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ENTREGAS & FEEDBACKS -->
+    <section class="feedbacks-section" id="entregas">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// Conquistas Diárias & Histórias reais</span>
+          <h2>Quem pedalou, <span>recomenda</span></h2>
+        </div>
+
+        <div class="feedback-carousel-container">
+          <div class="feedback-track" id="feedback-track">
+            <!-- Depoimento 1 -->
+            <div class="feedback-card" id="feedback-card-1">
+              <div class="feedback-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1541614101331-1a5a3a194e92?auto=format&fit=crop&w=400&q=80&sig=feedback1" alt="Entrega da Via Volt S" class="feedback-img">
+              </div>
+              <div class="feedback-details-wrapper">
+                <p class="feedback-quote">
+                  "A Via Volt S mudou meu trajeto diário pro trabalho. Eu levava 45 minutos de carro no trânsito pesado, hoje faço em 20 minutos ciclando na ciclovia, sem cansar e economizando muito combustível."
+                </p>
+                <div class="feedback-author">Roberto S. Silva</div>
+                <div class="feedback-bike-model">Proprietário da Via Volt S-Series</div>
+              </div>
+            </div>
+
+            <!-- Depoimento 2 -->
+            <div class="feedback-card" id="feedback-card-2">
+              <div class="feedback-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=400&q=80&sig=feedback2" alt="Entrega da Via Speed Carbon" class="feedback-img">
+              </div>
+              <div class="feedback-details-wrapper">
+                <p class="feedback-quote">
+                  "Atendimento espetacular da equipe. Comprei a Via Speed Carbon e recebi ela montada, regulada e lubrificada no mesmo dia. A bike é incrivelmente leve e rápida."
+                </p>
+                <div class="feedback-author">Mariana Rocha</div>
+                <div class="feedback-bike-model">Proprietária da Via Speed Carbon R-1</div>
+              </div>
+            </div>
+
+            <!-- Depoimento 3 -->
+            <div class="feedback-card" id="feedback-card-3">
+              <div class="feedback-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?auto=format&fit=crop&w=400&q=80&sig=feedback3" alt="Entrega da Via Trail E-Xtreme" class="feedback-img">
+              </div>
+              <div class="feedback-details-wrapper">
+                <p class="feedback-quote">
+                  "O motor elétrico da E-Xtreme é surpreendente. As subidas íngremes do meu bairro parecem planas agora. Recomendo muito o investimento, a autonomia bate fácil 85km."
+                </p>
+                <div class="feedback-author">Carlos Eduardo</div>
+                <div class="feedback-bike-model">Proprietário da Via Trail E-Xtreme</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Controles de Carrossel -->
+          <div class="carousel-controls">
+            <button class="carousel-btn" id="carousel-prev" aria-label="Depoimento Anterior">
+              <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="carousel-dots" id="carousel-dots">
+              <button class="carousel-dot active" data-index="0" aria-label="Ir para slide 1"></button>
+              <button class="carousel-dot" data-index="1" aria-label="Ir para slide 2"></button>
+              <button class="carousel-dot" data-index="2" aria-label="Ir para slide 3"></button>
+            </div>
+            <button class="carousel-btn" id="carousel-next" aria-label="Próximo Depoimento">
+              <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. DÚVIDAS FREQUENTES (ACCORDION) -->
+    <section class="faq-section" id="duvidas">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// Esclarecimentos rápidos</span>
+          <h2>Dúvidas <span>Frequentes</span></h2>
+        </div>
+
+        <div class="faq-container" id="faq-container">
+          <!-- Accordion Item 1 -->
+          <div class="faq-item" id="faq-item-1">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-answer-1">
+              <span class="faq-question">As bicicletas possuem garantia?</span>
+              <span class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="faq-content" id="faq-answer-1">
+              <div class="faq-answer">
+                Sim! Todos os nossos modelos convencionais e elétricos contam com garantia de 1 ano para o quadro e de 6 meses para os componentes de transmissão, suspensão e sistemas elétricos (incluindo bateria e motor).
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Item 2 -->
+          <div class="faq-item" id="faq-item-2">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-answer-2">
+              <span class="faq-question">Qual é a autonomia real da bateria das elétricas?</span>
+              <span class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="faq-content" id="faq-answer-2">
+              <div class="faq-answer">
+                A autonomia varia de acordo com o modelo de e-bike (entre 45km e 110km por carga completa). Fatores como o peso do ciclista, o nível de assistência do motor (Eco, Sport, Turbo), o relevo da pista e a pressão dos pneus influenciam no rendimento.
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Item 3 -->
+          <div class="faq-item" id="faq-item-3">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-answer-3">
+              <span class="faq-question">Como funciona a entrega das bicicletas?</span>
+              <span class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="faq-content" id="faq-answer-3">
+              <div class="faq-answer">
+                Para nossa região metropolitana, realizamos a entrega via frota própria. A bicicleta é entregue 100% montada, regulada e revisada por nossos mecânicos. Para outras regiões, enviamos por transportadora especializada em embalagem reforçada (necessita montagem final simples da roda dianteira e guidão).
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Item 4 -->
+          <div class="faq-item" id="faq-item-4">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-answer-4">
+              <span class="faq-question">Quais são as formas de pagamento aceitas?</span>
+              <span class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="faq-content" id="faq-answer-4">
+              <div class="faq-answer">
+                Aceitamos pagamentos à vista via Pix ou transferência com desconto de 5%. Parcelamos em até 12x sem juros nos cartões de crédito. Também trabalhamos com financiamentos de bike e aceitamos alguns cartões corporativos de mobilidade.
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Item 5 -->
+          <div class="faq-item" id="faq-item-5">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-answer-5">
+              <span class="faq-question">Como realizar a manutenção e recarga da bateria?</span>
+              <span class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="faq-content" id="faq-answer-5">
+              <div class="faq-answer">
+                A bateria é de íons de lítio bivolt (110v/220v), removível na maioria dos modelos, permitindo recarregar em qualquer tomada residencial ou no escritório. A carga completa leva de 4 a 6 horas. Recomendamos evitar descarregar totalmente a bateria e guardá-la em local seco.
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Item 6 -->
+          <div class="faq-item" id="faq-item-6">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-answer-6">
+              <span class="faq-question">A bicicleta elétrica precisa de carteira de habilitação (CNH) ou emplacamento?</span>
+              <span class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="faq-content" id="faq-answer-6">
+              <div class="faq-answer">
+                Não. Nossos modelos elétricos respeitam integralmente a legislação vigente do CONTRAN para veículos ciclomotores e bicicletas elétricas (pedal assistido de até 350W de potência, velocidade limitada a 32 km/h e sem acelerador manual na manopla). Podem circular livremente em ciclovias e ciclofaixas sem CNH ou licenciamento.
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Item 7 -->
+          <div class="faq-item" id="faq-item-7">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-answer-7">
+              <span class="faq-question">Vocês realizam revisões pós-venda?</span>
+              <span class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="faq-content" id="faq-answer-7">
+              <div class="faq-answer">
+                Sim! A primeira revisão (de reaperto e ajuste de cabos) após 30 dias de uso é totalmente gratuita em nossa oficina oficial. Recomendamos revisões periódicas a cada 6 meses para garantir a vida útil dos componentes e a segurança na rodagem.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. LOCALIZAÇÃO -->
+    <section class="location-section" id="localizacao">
+      <div class="container location-grid">
+        <div class="location-info">
+          <div class="section-header">
+            <span class="section-tag">// Venha fazer um test-ride</span>
+            <h2>Visite nossa <span>Loja Física</span></h2>
+          </div>
+          
+          <div class="location-card">
+            <h3 class="location-card-title">Informações de Contato</h3>
+            
+            <div class="location-details">
+              <a href="https://www.bing.com/maps/search?mepi=57%7E%7EEmbedded%7ELargeMapLink&ty=18&v=2&sV=1&qpvt=Avenida+Atl%C3%A2ntica+72%2C+Rio+Grande%2C+Rio+Grande+do+Sul+98207440&FORM=MIRE&q=Avenida+Atl%C3%A2ntica%2C+72%2C+Balne%C3%A1rio+Cassino%2C+Rio+Grande+-+RS%2C+96209-260&ppois=-32.178785_-52.1533594_Avenida+Atl%C3%A2ntica%2C+72%2C+Balne%C3%A1rio+Cassino%2C+Rio+Grande+-+RS%2C+96209-260_%7E&cp=-32.178785%7E-52.153359&lvl=11&style=r" target="_blank" rel="noopener noreferrer" class="location-detail-item">
+                <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div class="location-detail-text" id="store-address">
+                  <strong>Endereço:</strong><br>
+                  Avenida Atlântica, 72 - Cassino<br>
+                  Rio Grande - RS, CEP 96209-260
+                </div>
+              </a>
+
+              <div class="location-detail-item">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <div class="location-detail-text">
+                  <strong>Horário de Funcionamento:</strong><br>
+                  Segunda a Sexta: 09:00 às 19:00<br>
+                  Sábados: 09:00 às 16:00<br>
+                  Domingos e Feriados: Fechado
+                </div>
+              </div>
+
+              <div class="location-detail-item">
+                <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <div class="location-detail-text">
+                  <strong>WhatsApp Oficial:</strong><br>
+                  <span id="store-phone-display">+55 (53) 98422-9226</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Maps Iframe com Dark Mode Filter -->
+        <div class="map-wrapper" id="store-map-wrapper">
+          <iframe 
+            class="map-iframe"
+            src="https://maps.google.com/maps?q=-32.178785,-52.153359&z=16&output=embed" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Mapa de localização da loja física Via Bike">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. RODAPÉ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-logo">
+          <img src="logo.png" alt="Logo Via Bike" class="logo-img-footer">
+          <span>VIA <span>BIKE</span></span>
+        </div>
+        
+        <!-- Redes Sociais com links placeholder -->
+        <div class="social-links">
+          <a href="https://instagram.com/viabike" class="social-icon-btn" id="social-instagram" target="_blank" rel="noopener noreferrer" aria-label="Siga-nos no Instagram">
+            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://facebook.com/viabike" class="social-icon-btn" id="social-facebook" target="_blank" rel="noopener noreferrer" aria-label="Siga-nos no Facebook">
+            <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-icon-btn btn-whatsapp-link" id="social-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco no WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copyright" id="footer-copyright">
+          &copy; 2026 VIA BIKE. Todos os direitos reservados.
+        </div>
+        <div class="footer-credits">
+          Desenvolvido com foco em mobilidade urbana.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
